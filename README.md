@@ -1,9 +1,9 @@
 <p align="center">
   <strong>Hi there! 👋 I'm Elisa 🐤 </strong> <br />
   <br />
-  I'm a <stong> FullStack Developer </strong> with a background on chemistry and mechanics. <br />
+  I'm a <stong> software develop </strong> with a background on chemistry and mechanics. <br />
   I graduated from a FS Development <strong> Bootcamp </strong> at the end of 2021 with <strong> <a href="https://codeop.tech/">CodeOp</a></strong>. <br />
-  Currently working as a BE Developer at <strong><a href="https://weareadaptive.com/">Adaptive Financial Consulting</a></strong>. <br />
+  Currently working as a Systems Engineer at <strong><a href="https://weareadaptive.com/">Adaptive Financial Consulting</a></strong>. <br />
   From <strong> Menorca</strong>, living in <strong> Barcelona</strong>. <br />
   <br />
   <strong> Read more about me! 👇 </strong>
@@ -28,13 +28,13 @@
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white" />
   <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" />
 </p>
 
 ## 📖 Learning
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" />
 </p>
 
 ## 🔍 Where to find me
